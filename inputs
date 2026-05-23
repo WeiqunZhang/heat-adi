@@ -1,0 +1,9 @@
+heat.n_cells = 128 128 128  # number of cells
+heat.max_grid_size = 64     # maximum grid size
+heat.prob_lo = 0.0 0.0 0.0  # lower-left corner of the domain
+heat.prob_hi = 1.0 1.0 1.0  # upper-right corner
+
+heat.max_step = 100
+heat.cfl = 3.0
+
+heat.plot_int = 10
